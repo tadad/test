@@ -1,0 +1,9 @@
+{
+  "name": "notes-api",
+  "version": "1.0.0",
+  "description": "Minimal Node.js notes CRUD API with in-memory storage",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
